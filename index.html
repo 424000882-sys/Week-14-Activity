@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Production // Deployment Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top main-navbar">
+            <div class="container">
+                <a class="navbar-brand unique-logo" href="#">DEPLOYMENT//NODE</a>
+                <button class="navbar-toggler technical-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#versionNav" aria-controls="versionNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="versionNav">
+                    <ul class="navbar-nav ms-auto tech-nav-links">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Production</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#deployModal">Terminal Log</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page-main-spacing">
+        <section class="row mb-5">
+            <div class="col-12 border-left-indicator">
+                <h1 class="display-5 framework-headline">VERSION CONTROL CORE</h1>
+                <p class="section-desc-tag">Live cloud server hosting via automated continuous deployment pipelines.</p>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-5">
+            <div class="col-lg-4 col-md-6">
+                <article class="luxury-tech-card h-100">
+                    <div class="card-num-node">01 // LOCAL</div>
+                    <h3 class="card-title-node">Git Version Tracking</h3>
+                    <p class="card-text-node">Initializing structural snapshots tracking project development milestones. Revert runtime files cleanly across incremental commit history branches.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="luxury-tech-card h-100">
+                    <div class="card-num-node">02 // REMOTE</div>
+                    <h3 class="card-title-node">GitHub Repositories</h3>
+                    <p class="card-text-node">Deploying data backup buffers to remote cloud servers to manage source code integrity and secure version control access layers.</p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-12">
+                <article class="luxury-tech-card h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="card-num-node">03 // HOSTING</div>
+                        <h3 class="card-title-node">GitHub Pages Pipeline</h3>
+                        <p class="card-text-node">Compiling and launching static production application builds live on public networks using standard remote repository targets.</p>
+                    </div>
+                    <button class="btn accent-action-btn w-100 mt-4 py-2" data-bs-toggle="modal" data-bs-target="#deployModal">Intercept Status Logs</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="system-footer text-center fixed-bottom">
+        <div class="container">
+            <p class="m-0">&copy; 2026 PRODUCTION REGISTRY TERMINAL. Tracked via Git Version Control Specifications.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="deployModal" tabindex="-1" aria-labelledby="deployModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content luxury-modal-box">
+                <div class="modal-header luxury-modal-header pb-2">
+                    <h5 class="modal-title luxury-modal-title" id="deployModalLabel">PIPELINE MONITOR LOG</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body luxury-modal-body">
+                    <p class="text-cyan-accent mb-2">STATUS: Pipeline successfully verified.</p>
+                    <p class="text-muted-gray mb-4">Repository main branches synced cleanly with background deployment instances. Domain servers active.</p>
+                    <div class="d-flex justify-content-end">
+                        <button type="button" class="btn btn-close-trigger px-4" data-bs-dismiss="modal">Close Monitor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
